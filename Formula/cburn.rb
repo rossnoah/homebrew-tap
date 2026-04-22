@@ -1,25 +1,25 @@
 class Cburn < Formula
   desc "A fast Rust rewrite of codeburn - ai token usage analysis with a TUI."
   homepage "https://github.com/rossnoah/codeburn-rs"
-  version "0.1.0"
+  version "0.1.1"
   if OS.mac?
     if Hardware::CPU.arm?
-      url "https://github.com/rossnoah/codeburn-rs/releases/download/v0.1.0/cburn-aarch64-apple-darwin.tar.xz"
-      sha256 "99308f372be27801128381677732060ccbf1414a681398a8b14ba432358e645e"
+      url "https://github.com/rossnoah/codeburn-rs/releases/download/v0.1.1/cburn-aarch64-apple-darwin.tar.xz"
+      sha256 "9d542a0c73290dcac8c9ee48330ad9980cecafdca478867d41a64869f35ae207"
     end
     if Hardware::CPU.intel?
-      url "https://github.com/rossnoah/codeburn-rs/releases/download/v0.1.0/cburn-x86_64-apple-darwin.tar.xz"
-      sha256 "e696d4c2fa81d77cc7d7a6bba38f37ae5d8a9904cbd12adde990954a9d1809b3"
+      url "https://github.com/rossnoah/codeburn-rs/releases/download/v0.1.1/cburn-x86_64-apple-darwin.tar.xz"
+      sha256 "90d43b44a0d6242775436316cd99e76123adc7895f59276077315d06711c4893"
     end
   end
   if OS.linux?
     if Hardware::CPU.arm?
-      url "https://github.com/rossnoah/codeburn-rs/releases/download/v0.1.0/cburn-aarch64-unknown-linux-gnu.tar.xz"
-      sha256 "190b1a9b6837edc7dcfbad32e253a80983bdfe39cf43cbb69941ede914677d7b"
+      url "https://github.com/rossnoah/codeburn-rs/releases/download/v0.1.1/cburn-aarch64-unknown-linux-gnu.tar.xz"
+      sha256 "415c42807bf7a3e9065a978d74d71d9feee639a3f2c418b0c00451fdb05047e4"
     end
     if Hardware::CPU.intel?
-      url "https://github.com/rossnoah/codeburn-rs/releases/download/v0.1.0/cburn-x86_64-unknown-linux-gnu.tar.xz"
-      sha256 "e215c8e866222179cada1fd14c6125f911b823e62805437202fc3871d06bef09"
+      url "https://github.com/rossnoah/codeburn-rs/releases/download/v0.1.1/cburn-x86_64-unknown-linux-gnu.tar.xz"
+      sha256 "36b8c10177a62958f523ee8e237f8c1c562f70537f94efe9140eb326344b5a60"
     end
   end
   license "MIT"
